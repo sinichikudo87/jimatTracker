@@ -1,5 +1,5 @@
-const net = require("net");     // built-in, tidak perlu npm
-const axios = require("axios"); // perlu install
+const net = require("net");
+const axios = require("axios");
 
 const LARAVEL_API = "http://127.0.0.1:8000/api/gps/save";
 
